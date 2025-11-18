@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Jalabizo.API", "Jalabizo.API\Jalabizo.API.csproj", "{307BCA42-1784-443C-B592-30C0BD076CBB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Jalabizo.Domain", "Jalabizo.Domain\Jalabizo.Domain.csproj", "{671703DB-6409-4E2A-938D-6C9091E005EA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Jalabizo.Infrastructure", "Jalabizo.Infrastructure\Jalabizo.Infrastructure.csproj", "{FCB5C402-6CE9-4F49-B6F5-2AF456A347D6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Jalabizo.Application", "Jalabizo.Application\Jalabizo.Application.csproj", "{C69C904E-2786-4C5D-BDD4-6EA5FA4F3354}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Jalabizo.Dashboard", "Jalabizo.Dashboard\Jalabizo.Dashboard.csproj", "{39515959-F96E-4BCF-8FF0-27D56C7D8574}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{307BCA42-1784-443C-B592-30C0BD076CBB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{307BCA42-1784-443C-B592-30C0BD076CBB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{307BCA42-1784-443C-B592-30C0BD076CBB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{307BCA42-1784-443C-B592-30C0BD076CBB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{671703DB-6409-4E2A-938D-6C9091E005EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{671703DB-6409-4E2A-938D-6C9091E005EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{671703DB-6409-4E2A-938D-6C9091E005EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{671703DB-6409-4E2A-938D-6C9091E005EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FCB5C402-6CE9-4F49-B6F5-2AF456A347D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCB5C402-6CE9-4F49-B6F5-2AF456A347D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCB5C402-6CE9-4F49-B6F5-2AF456A347D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCB5C402-6CE9-4F49-B6F5-2AF456A347D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C69C904E-2786-4C5D-BDD4-6EA5FA4F3354}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C69C904E-2786-4C5D-BDD4-6EA5FA4F3354}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C69C904E-2786-4C5D-BDD4-6EA5FA4F3354}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C69C904E-2786-4C5D-BDD4-6EA5FA4F3354}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39515959-F96E-4BCF-8FF0-27D56C7D8574}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39515959-F96E-4BCF-8FF0-27D56C7D8574}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39515959-F96E-4BCF-8FF0-27D56C7D8574}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39515959-F96E-4BCF-8FF0-27D56C7D8574}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B046F780-FCD1-4F45-9061-6714D39E10C1}
+	EndGlobalSection
+EndGlobal

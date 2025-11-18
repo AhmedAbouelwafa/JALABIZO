@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.8" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Bases\" />
+    <Folder Include="Controllers\" />
+    <Folder Include="DependencyInjection\" />
+    <Folder Include="Extensions\" />
+    <Folder Include="Middlewares\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Jalabizo.Application\Jalabizo.Application.csproj" />
+    <ProjectReference Include="..\Jalabizo.Infrastructure\Jalabizo.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

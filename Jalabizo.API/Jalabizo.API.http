@@ -1,0 +1,6 @@
+@Jalabizo.API_HostAddress = http://localhost:5108
+
+GET {{Jalabizo.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

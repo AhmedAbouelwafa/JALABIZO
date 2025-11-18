@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Configurations\" />
+    <Folder Include="Context\" />
+    <Folder Include="Data\" />
+    <Folder Include="DependencyInjection\" />
+    <Folder Include="Repositories\Base\GenericRepo\" />
+    <Folder Include="Repositories\Base\UnitOfWork\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Jalabizo.Domain\Jalabizo.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
